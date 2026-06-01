@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Sobre mí - Lizeth Claudia Guzmán Monjaraz</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* FONDO GENERAL */
+body{
+    background: linear-gradient(135deg,#e3f2fd,#f3e5f5);
+}
+
+/* NAVBAR */
+.navbar-brand{
+    font-weight:bold;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(135deg,#6f42c1,#0dcaf0);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    border-radius:0 0 35px 35px;
+}
+
+/* FOTO PERFIL */
+.profile-img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    box-shadow:0 0 25px rgba(255,255,255,0.7);
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ANIMACION FLOTANTE */
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0px);}
+}
+
+/* TARJETA PRINCIPAL */
+.card-main{
+    border:none;
+    border-radius:25px;
+    box-shadow:0 10px 35px rgba(0,0,0,0.15);
+    padding:30px;
+    margin-top:20px;
+    background:white;
+    animation: aparecer 1s ease;
+}
+
+/* ANIMACION ENTRADA */
+@keyframes aparecer{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* TARJETAS CUALIDADES */
+.card-quality{
+    border:none;
+    border-radius:15px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card-quality:hover{
+    transform:translateY(-8px);
+}
+
+/* ALERTA */
+.alert{
+    border-radius:15px;
+}
+
+/* TITULOS */
+h3{
+    margin-top:20px;
+    color:#6f42c1;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+
+<a class="navbar-brand" href="index.html">Mi Sitio Web</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+<li class="nav-item"><a class="nav-link active" href="sobremi.html">Sobre mí</a></li>
+<li class="nav-item"><a class="nav-link" href="estudios.html">Estudios</a></li>
+<li class="nav-item"><a class="nav-link" href="hobbies.html">Hobbies</a></li>
+<li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+<li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HEADER -->
+<header>
+
+<img src="img/yo.jpg" class="profile-img mb-3">
+
+<h1>👩‍💻 Sobre mí</h1>
+<p class="lead">Conoce un poco más acerca de mi vida, intereses y metas</p>
+
+</header>
+
+<!-- CONTENIDO -->
+<div class="container mt-5">
+
+<div class="card card-main">
+
+<!-- QUIÉN SOY -->
+<h3>✨ ¿Quién soy?</h3>
+
+<p>
+Mi nombre es <strong>Lizeth Claudia Guzmán Monjaraz</strong>.
+Nací el <strong>19 de enero de 2008</strong> y actualmente tengo
+<strong>18 años</strong>. Soy estudiante del <strong>EMSaD 18 de Sindihui</strong>,
+grupo <strong>601</strong>.
+</p>
+
+<p>
+Me considero una persona responsable, respetuosa y comprometida con mis estudios.
+Siempre trato de dar lo mejor de mí y seguir aprendiendo cada día.
+</p>
+
+<!-- INTERESES -->
+<h3>💡 Mis intereses</h3>
+
+<ul>
+<li>Tecnología e informática</li>
+<li>Diseño web</li>
+<li>Aprender nuevas habilidades</li>
+<li>Escuchar música</li>
+<li>Actividades escolares</li>
+<li>Tiempo con familia y amigos</li>
+</ul>
+
+<!-- CUALIDADES -->
+<h3>⭐ Mis cualidades</h3>
+
+<div class="row mt-3">
+
+<div class="col-md-4">
+<div class="card card-quality p-3 text-center">
+<h5>💪 Responsable</h5>
+<p>Cumplo con mis tareas y compromisos.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card card-quality p-3 text-center">
+<h5>🚀 Perseverante</h5>
+<p>Me esfuerzo para alcanzar mis objetivos.</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card card-quality p-3 text-center">
+<h5>🤝 Respetuosa</h5>
+<p>Valoro a las personas y sus opiniones.</p>
+</div>
+</div>
+
+</div>
+
+<!-- METAS -->
+<h3>🎯 Mis metas</h3>
+
+<p>
+Terminar mi bachillerato y continuar mi preparación profesional.
+Deseo crecer académica y personalmente para alcanzar mis sueños.
+</p>
+
+<!-- FRASE -->
+<div class="alert alert-primary text-center mt-4">
+
+<strong>
+“La constancia y el esfuerzo son la clave para alcanzar cualquier meta.”
+</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-primary text-white text-center p-3 mt-5">
+<p>&copy; 2026 - Lizeth Claudia Guzmán Monjaraz</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
